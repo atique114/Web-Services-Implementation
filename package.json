@@ -1,0 +1,18 @@
+{
+  "name": "secure-service-hub",
+  "version": "1.0.0",
+  "description": "Minor project with a secured REST API, HTML/CSS/JS frontend, and external service integration.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "rest-api",
+    "security",
+    "integration",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT"
+}

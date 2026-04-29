@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DummyJSON API Viewer</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero-card">
+        <p class="eyebrow">Minor Project</p>
+        <h1>DummyJSON API Viewer</h1>
+        <p class="hero-copy">
+          This website fetches data from an external web service through my own
+          REST API and shows the response to the user.
+        </p>
+
+        <div class="toolbar">
+          <button id="loadProductsBtn">Fetch Data</button>
+          <button id="clearProductsBtn" class="secondary">Clear</button>
+        </div>
+
+        <div class="status-row">
+          <div class="status-card">
+            <span class="status-label">Status</span>
+            <strong id="statusText">Ready</strong>
+          </div>
+          <div class="status-card">
+            <span class="status-label">Source</span>
+            <strong id="sourceText">DummyJSON Test API</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="posts-section">
+        <div class="section-head">
+          <h2>API Response</h2>
+          <p id="resultsMeta" class="meta">Click "Fetch Data" to load the response.</p>
+        </div>
+        <div id="productsList" class="posts-grid"></div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
